@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main app theme - light, no action bar (we use custom toolbars) -->
+    <style name="Theme.Algorithms" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_purple</item>
+        <item name="colorPrimaryDark">@color/status_bar_dark</item>
+        <item name="colorAccent">@color/brand_purple</item>
+        <item name="android:windowBackground">@color/off_white</item>
+        <item name="android:statusBarColor">@color/status_bar_dark</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Splash screen theme (dark background) -->
+    <style name="Theme.Algorithms.Splash" parent="Theme.Algorithms">
+        <item name="android:windowBackground">@color/deep_navy</item>
+        <item name="android:statusBarColor">@color/deep_navy</item>
+    </style>
+
+    <!-- Card style -->
+    <style name="CardStyle">
+        <item name="android:background">@color/white</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+
+    <!-- Input field style -->
+    <style name="InputStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">10dp</item>
+        <item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item>
+        <item name="boxCornerRadiusBottomEnd">10dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+
+    <!-- Primary button style -->
+    <style name="PrimaryButton">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <!-- Outline button style -->
+    <style name="OutlineButton">
+        <item name="android:textSize">13sp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+</resources>

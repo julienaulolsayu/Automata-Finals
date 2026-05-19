@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base colors -->
+    <color name="brand_purple">#6C63FF</color>
+    <color name="brand_purple_light">#9B8FFF</color>
+    <color name="brand_purple_tint">#EAE8FF</color>
+    <color name="deep_navy">#1A1A2E</color>
+    <color name="off_white">#F8F8FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_border">#E0DEFF</color>
+    <color name="hint_text">#888888</color>
+    <color name="body_text">#333333</color>
+
+    <!-- Module accent colors -->
+    <color name="division_color">#6C63FF</color>
+    <color name="division_tint">#EAE8FF</color>
+    <color name="division_light">#9B8FFF</color>
+
+    <color name="euclidean_color">#00AACC</color>
+    <color name="euclidean_tint">#E0F8FF</color>
+    <color name="euclidean_light">#00D2FF</color>
+
+    <color name="collatz_color">#FF6B9D</color>
+    <color name="collatz_tint">#FFE8F2</color>
+    <color name="collatz_light">#FF9BBD</color>
+
+    <color name="fibonacci_color">#C8A000</color>
+    <color name="fibonacci_tint">#FFF8E0</color>
+    <color name="fibonacci_light">#FFD166</color>
+
+    <color name="lucas_color">#27AE60</color>
+    <color name="lucas_tint">#E6FAF0</color>
+    <color name="lucas_light">#2ECC71</color>
+
+    <color name="tribonacci_color">#FF8C42</color>
+    <color name="tribonacci_tint">#FFF0E6</color>
+    <color name="tribonacci_light">#FFAA70</color>
+
+    <!-- Status bar / system -->
+    <color name="status_bar_dark">#16213E</color>
+    <color name="transparent">#00000000</color>
+    <color name="divider">#EEEEEE</color>
+    <color name="error_red">#D32F2F</color>
+</resources>

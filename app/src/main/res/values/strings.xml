@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Algorithms &amp; Number Sequences</string>
+
+    <!-- Home -->
+    <string name="home_title">Algorithms</string>
+    <string name="home_subtitle">Number Sequences</string>
+    <string name="home_prompt">Choose an algorithm to explore</string>
+
+    <!-- Module names -->
+    <string name="division_name">Division Algorithm</string>
+    <string name="euclidean_name">Euclidean Algorithm</string>
+    <string name="collatz_name">Collatz Sequence</string>
+    <string name="fibonacci_name">Fibonacci Numbers</string>
+    <string name="lucas_name">Lucas Numbers</string>
+    <string name="tribonacci_name">Tribonacci Numbers</string>
+
+    <!-- Module taglines -->
+    <string name="division_tag">Quotient &amp; remainder</string>
+    <string name="euclidean_tag">Greatest Common Divisor</string>
+    <string name="collatz_tag">3x+1 conjecture</string>
+    <string name="fibonacci_tag">Fₙ = Fₙ₋₁ + Fₙ₋₂</string>
+    <string name="lucas_tag">Lₙ = Lₙ₋₁ + Lₙ₋₂</string>
+    <string name="tribonacci_tag">Tₙ = Tₙ₋₁ + Tₙ₋₂ + Tₙ₋₃</string>
+
+    <!-- Validation messages -->
+    <string name="error_empty">Input cannot be empty.</string>
+    <string name="error_not_number">Only numeric values are allowed.</string>
+    <string name="error_not_positive">Please enter a positive integer greater than 0.</string>
+    <string name="error_divisor_zero">Divisor (b) cannot be zero.</string>
+    <string name="error_too_large">Value is too large. Please enter a number ≤ 1,000.</string>
+    <string name="error_terms_too_large">Number of terms is too large. Please enter a value ≤ 50.</string>
+
+    <!-- Buttons -->
+    <string name="btn_compute">COMPUTE</string>
+    <string name="btn_generate">GENERATE SEQUENCE</string>
+    <string name="btn_clear">Clear Fields</string>
+    <string name="btn_try_again">Try Another Value</string>
+
+    <!-- Labels -->
+    <string name="label_result">RESULT</string>
+    <string name="label_input_summary">INPUT</string>
+    <string name="label_steps">STEP-BY-STEP</string>
+    <string name="label_sequence">SEQUENCE</string>
+</resources>

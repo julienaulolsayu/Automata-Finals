@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:background="@color/off_white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:layout_marginTop="45dp"
+        android:background="@color/off_white">
+
+        <LinearLayout
+            android:id="@+id/btnBack"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_icon_collatz"
+            android:gravity="center"
+            android:layout_marginEnd="12dp"
+            android:clickable="true"
+            android:focusable="true">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="‹" android:textSize="22sp" android:textColor="@color/collatz_color" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/collatz_name"
+            android:textSize="17sp" android:textStyle="bold" android:textColor="@color/deep_navy" />
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingBottom="32dp">
+
+            <!-- INTRO -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@drawable/bg_header_collatz"
+                android:padding="16dp" android:layout_marginBottom="14dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="What is the Collatz Sequence?" android:textSize="15sp"
+                    android:textStyle="bold" android:textColor="#FFFFFF" android:layout_marginBottom="6dp" />
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="The Collatz Conjecture (also called the 3n+1 problem) is one of the most famous unsolved problems in mathematics. Starting with any positive integer, the sequence always eventually reaches 1."
+                    android:textSize="13sp" android:textColor="#EEFFFFFF"
+                    android:lineSpacingMultiplier="1.5" android:layout_marginBottom="10dp" />
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Rules:" android:textSize="13sp" android:textStyle="bold"
+                    android:textColor="#FFFFFF" android:layout_marginBottom="4dp" />
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="• If previous term is ODD  →  3x + 1\n• If previous term is EVEN  →  x ÷ 2\n• Sequence ends when it reaches 1\nNote: The initial value should be any positive odd integer"
+                    android:textStyle="italic"
+                    android:textSize="13sp" android:textColor="#DDFFFFFF" android:lineSpacingMultiplier="1.6" />
+            </LinearLayout>
+
+            <!-- INPUT -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ENTER VALUE" android:textSize="11sp" android:textStyle="bold"
+                android:textColor="@color/hint_text" android:letterSpacing="0.08"
+                android:layout_marginBottom="10dp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilN"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="e.g. 13, 19, 27"
+                android:layout_marginBottom="20dp"
+                app:boxCornerRadiusTopStart="10dp" app:boxCornerRadiusTopEnd="10dp"
+                app:boxCornerRadiusBottomStart="10dp" app:boxCornerRadiusBottomEnd="10dp"
+                app:boxStrokeColor="@color/collatz_color"
+                app:hintTextColor="@color/collatz_color">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etN"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="number" android:maxLength="7" android:textSize="15sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCompute"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="GENERATE SEQUENCE"
+                android:textColor="@color/white" android:textStyle="bold"
+                android:paddingTop="14dp" android:paddingBottom="14dp"
+                android:layout_marginBottom="10dp"
+                app:backgroundTint="@color/collatz_color" app:cornerRadius="24dp" />
+
+            <!-- RESULT -->
+            <LinearLayout android:id="@+id/layoutResult"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:visibility="gone">
+
+
+
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_header_collatz"
+                    android:orientation="horizontal" android:padding="16dp"
+                    android:layout_marginBottom="10dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="STOPPING TIME" android:textSize="10sp"
+                            android:textColor="#AAFFFFFF" android:letterSpacing="0.06"
+                            android:layout_marginBottom="4dp" />
+                        <TextView android:id="@+id/tvStoppingTime"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:textSize="42sp" android:textStyle="bold" android:textColor="#FFFFFF" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="steps to reach 1"
+                            android:textSize="11sp" android:textColor="#CCFFFFFF" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:gravity="end">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="PEAK VALUE" android:textSize="10sp"
+                            android:textColor="#AAFFFFFF" android:letterSpacing="0.06"
+                            android:layout_marginBottom="4dp" />
+                        <TextView android:id="@+id/tvPeak"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:textSize="24sp" android:textStyle="bold" android:textColor="#FFFFFF" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    app:cardCornerRadius="14dp" app:cardElevation="1dp"
+                    app:cardBackgroundColor="@color/white">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="14dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="SEQUENCE" android:textSize="10sp" android:textStyle="bold"
+                            android:textColor="@color/hint_text" android:letterSpacing="0.08"
+                            android:layout_marginBottom="8dp" />
+                        <TextView android:id="@+id/tvSequence"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:textSize="13sp" android:textColor="@color/body_text"
+                            android:lineSpacingMultiplier="1.7" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnTryAgain"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="@string/btn_try_again"
+                    android:paddingTop="12dp" android:paddingBottom="12dp"
+                    app:strokeColor="@color/collatz_color"
+                    android:textColor="@color/collatz_color" android:textStyle="bold"
+                    app:cornerRadius="24dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
